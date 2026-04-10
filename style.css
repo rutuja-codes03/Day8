@@ -1,0 +1,13 @@
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    text-align: center;
+    background: #f4f6f9;
+    padding: 30px;
+    margin: 0;
+}
+ul {
+    width: fit-content;
+    margin: 0 auto;   /* Centers the whole list */
+    text-align: left; /* Keep text normal (optional) */
+}
